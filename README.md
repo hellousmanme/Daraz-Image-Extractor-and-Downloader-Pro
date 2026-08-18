@@ -1,10 +1,6 @@
 # Daraz-Image-Extractor-and-Downloader-Pro
 Daraz Image Extractor and Downloader lets you instantly extract and download all product images from any Daraz.pk product page in original, uncompressed quality. Images are automatically saved into a neatly organized folder named after the product title, numbered in sequence for easy browsing and reuse. Fast, free, and privacy-friendly to use.
 
-# Daraz Image Extractor and Downloader
-
-A lightweight Chrome extension that extracts and downloads all product images from [Daraz.pk](https://www.daraz.pk) product pages — in original quality, organized automatically into a folder named after the product.
-
 ## Features
 
 - **Auto-Detection** — Detects whether the current tab is a Daraz product page and warns you if it isn't.
